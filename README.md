@@ -5,7 +5,7 @@
 
 I'm **Teja**!
 
-A current junior at university, I'm currently interested in the domain of AI & ML at the moment.
+A current senior at university, I'm currently interested in the domain of AI & ML at the moment.
 
 
   Would love to chat so do hit me up! :)
